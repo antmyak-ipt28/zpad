@@ -1,0 +1,5 @@
+numpy
+pandas
+urllib
+ipykernel
+scikit-learn
